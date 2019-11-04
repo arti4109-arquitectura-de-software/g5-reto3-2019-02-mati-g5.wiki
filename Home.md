@@ -14,6 +14,10 @@ Se desea validar que la entrada, eliminación o creación de una nueva instancia
 
 ![Arquitectura del Experimento de Flexibilidad](https://github.com/arti4109-arquitectura-de-software/g5-reto3-2019-02-mati-g5/blob/master/Reto%203.png?raw=true)
 
+El vídeo del experimento se enlaza a continuación:
+
+[Experimento Flexibilidad Reto 3](https://youtu.be/hbuvGmZuWUc)
+
 # Descripcion del experimento de Interoperabilidad:
 
 Para el experimento, se recibirán diferentes formatos de HL7 que se encuentran actualmente en el mercado, con el fin de recibir la información de todas las EPS e IPS pertenecientes a la Holding. Para ello, se simularán diferentes formatos de HL7 y se canonizará la información, de modo qué, pueda convertirse a un formato estándar dentro de la Holding, para ello, se dispondrá de formatos como Json y XML. 
