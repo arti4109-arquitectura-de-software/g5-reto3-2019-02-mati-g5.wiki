@@ -33,4 +33,4 @@ El diagrama de contexto que explica cómo se concibió el reto es:
 ![Diagrama de Contexto](https://github.com/arti4109-arquitectura-de-software/g5-reto3-2019-02-mati-g5/blob/master/Diagrama%20de%20Contexto%20(2).png)
 
 El diagrama de componentes que explica cómo se concibió el reto es:
-
+![Diagrama de Componentes](https://github.com/arti4109-arquitectura-de-software/g5-reto3-2019-02-mati-g5/blob/master/Vista%20Funcional%20-%20Componentes%20-%20Diagrama_componente_integrador.jpeg)
