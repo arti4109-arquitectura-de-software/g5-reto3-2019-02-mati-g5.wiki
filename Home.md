@@ -16,7 +16,7 @@ Se desea validar que la entrada, eliminación o creación de una nueva instancia
 
 El vídeo del experimento se enlaza a continuación:
 
-[Experimento Flexibilidad Reto 3](https://youtu.be/hbuvGmZuWUc)
+[Experimento Flexibilidad Reto 3](https://youtu.be/0yPurHahov4)
 
 # Descripcion del experimento de Interoperabilidad:
 
