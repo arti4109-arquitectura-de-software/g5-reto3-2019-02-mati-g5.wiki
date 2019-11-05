@@ -27,3 +27,7 @@ Para el experimento, se recibirán diferentes formatos de HL7 que se encuentran 
 Se desea validar que ante la entrada de diferentes formatos de HL7, podemos realizar la interpretación hacia un formato conocido para la holding (json o xml) con el fin de lograr la unificación de la historia clínica cardíaca para los pacientes de la holding. 
 
 [Experimento interoperabilidad](https://github.com/arti4109-arquitectura-de-software/g5-reto3-2019-02-mati-g5/blob/master/Experimento_interoperabilidad.avi)
+
+El diagrama de contexto que explica cómo se concibió el reto es:
+
+![Diagrama de Contexto](https://github.com/arti4109-arquitectura-de-software/g5-reto3-2019-02-mati-g5/blob/master/Diagrama%20de%20Contexto%20(2).png)
