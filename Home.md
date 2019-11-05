@@ -31,3 +31,6 @@ Se desea validar que ante la entrada de diferentes formatos de HL7, podemos real
 El diagrama de contexto que explica cómo se concibió el reto es:
 
 ![Diagrama de Contexto](https://github.com/arti4109-arquitectura-de-software/g5-reto3-2019-02-mati-g5/blob/master/Diagrama%20de%20Contexto%20(2).png)
+
+El diagrama de componentes que explica cómo se concibió el reto es:
+
